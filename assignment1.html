@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sample Webpage</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        .header {
+            background: #2c3e50;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .social a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
+
+        .social a:hover {
+            color: yellow;
+        }
+
+        /* Menubar */
+        .menubar {
+            background: #34495e;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        .menubar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        .menubar a:hover {
+            color: yellow;
+        }
+
+        /* Layout */
+        .container {
+            display: flex;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 25%;
+            background: #ecf0f1;
+            padding: 20px;
+        }
+
+        /* Main Content */
+        .main {
+            width: 75%;
+            padding: 20px;
+        }
+
+        .box {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 20px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .box img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <div class="logo">MyLogo</div>
+        <div class="social">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+    </div>
+
+    <!-- Menubar -->
+    <div class="menubar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- Content Section -->
+    <div class="container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>Custom Data</h3>
+            <p>• Latest Updates</p>
+            <p>• Categories</p>
+            <p>• Quick Links</p>
+            <p>• Announcements</p>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main">
+
+            <div class="box">
+                <h3>Web Design</h3>
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Web Design">
+                <p>We provide modern and responsive website design services.</p>
+            </div>
+
+            <div class="box">
+                <h3>Digital Marketing</h3>
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f" alt="Marketing">
+                <p>Grow your business with powerful digital marketing strategies.</p>
+            </div>
+
+            <div class="box">
+                <h3>App Development</h3>
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="App Development">
+                <p>We build user-friendly and scalable mobile applications.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        © 2026 My Website | All Rights Reserved
+    </div>
+
+</body>
+</html>

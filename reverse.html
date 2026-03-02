@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reverse String</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            width: 350px;
+            text-align: center;
+            color: white;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            font-size: 16px;
+            border-radius: 6px;
+            border: none;
+        }
+
+        button {
+            padding: 8px 18px;
+            background: #00c6ff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #0072ff;
+            transform: scale(1.05);
+        }
+
+        .result {
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Reverse String</h2>
+
+    <input type="text" id="textInput" placeholder="Enter text">
+
+    <br>
+    <button onclick="reverseString()">Reverse</button>
+
+    <div class="result" id="output"></div>
+</div>
+
+<script>
+
+function reverseString() {
+    let text = document.getElementById("textInput").value;
+
+    if (text.trim() === "") {
+        document.getElementById("output").innerText = "Please enter text";
+        return;
+    }
+
+    let reversed = text.split('').reverse().join('');
+    document.getElementById("output").innerText = "Reversed: " + reversed;
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vowel & Consonant Counter</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #f6d365, #fda085);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 450px;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            background: #ff7e5f;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #eb5757;
+        }
+
+        #output {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #444;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Vowel & Consonant Counter</h2>
+
+        <p><b>String:</b> JavaScript is very powerful language</p>
+
+        <button onclick="countLetters()">Count</button>
+
+        <div id="output"></div>
+    </div>
+
+    <script>
+        function countLetters() {
+
+            let str = "JavaScript is very powerful language";
+
+            let vowels = 0;
+            let consonants = 0;
+
+            for (let i = 0; i < str.length; i++) {
+
+                let ch = str[i].toLowerCase();
+
+                if (ch >= 'a' && ch <= 'z') {
+
+                    if ("aeiou".includes(ch)) {
+                        vowels++;
+                    } else {
+                        consonants++;
+                    }
+                }
+            }
+
+            document.getElementById("output").innerHTML =
+                "Vowels: " + vowels + "<br>Consonants: " + consonants;
+        }
+    </script>
+
+</body>
+</html>

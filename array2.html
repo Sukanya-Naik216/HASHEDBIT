@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Splice Example</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #89f7fe, #66a6ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 400px;
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            background: #4e73df;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #2e59d9;
+        }
+
+        #output {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #444;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Array.splice() Example</h2>
+
+        <p><b>Original:</b> INDIA</p>
+
+        <button onclick="modifyString()">Convert</button>
+
+        <div id="output"></div>
+    </div>
+
+    <script>
+        function modifyString() {
+
+            let string = "INDIA";
+
+            // Convert string to array
+            let arr = string.split("");
+
+            // Remove last 3 letters (DIA) and insert DONESIA
+            arr.splice(3, 2, "O", "N", "E", "S", "I", "A");
+
+            let result = arr.join("");
+
+            document.getElementById("output").innerHTML =
+                "Output: " + result;
+        }
+    </script>
+
+</body>
+</html>

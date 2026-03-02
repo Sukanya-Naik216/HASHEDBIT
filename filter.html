@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Filter Numbers Greater Than 5</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+            text-align: center;
+            width: 420px;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: #00c6ff;
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s ease;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0, 114, 255, 0.6);
+        }
+
+        #output {
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #00ffcc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Filter Numbers Greater Than 5</h2>
+
+        <p><b>Input Array:</b> [1,2,3,9,10,7,5,4,3]</p>
+
+        <button onclick="filterNumbers()">Filter Numbers</button>
+
+        <div id="output"></div>
+    </div>
+
+    <script>
+
+        function filterNumbers() {
+
+            let inputArr = [1,2,3,9,10,7,5,4,3];
+
+            let result = inputArr.filter(function(num) {
+                return num > 5;
+            });
+
+            document.getElementById("output").innerHTML =
+                "Output: [" + result.join(", ") + "]";
+        }
+
+    </script>
+
+</body>
+</html>

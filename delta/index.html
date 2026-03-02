@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Assignment</title>
+</head>
+<body>
+    <h2>Open Console to See Output</h2>
+
+<script>
+
+// 1️⃣ let, const, var difference
+function checkScope() {
+    var a = "I am var (Function Scoped)";
+    let b = "I am let (Block Scoped)";
+    const c = "I am const (Block Scoped & Cannot Reassign)";
+
+    console.log(a);
+    console.log(b);
+    console.log(c);
+}
+checkScope();
+
+console.log("------------------------------------------------");
+
+// 2️⃣ Fruits Array - Return Second Fruit
+const fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes"];
+
+function getSecondFruit() {
+    return fruits[1];
+}
+console.log("Second Fruit:", getSecondFruit());
+
+console.log("------------------------------------------------");
+
+// 3️⃣ push() and pop()
+function modifyArray(arr) {
+    arr.push("New Element");
+    arr.pop();
+    return arr;
+}
+console.log("Modified Array:", modifyArray([1,2,3]));
+
+console.log("------------------------------------------------");
+
+// 4️⃣ map() - Square Numbers
+const numbers = [1,2,3,4,5];
+
+function squareNumbers(arr) {
+    return arr.map(num => num * num);
+}
+console.log("Squared Numbers:", squareNumbers(numbers));
+
+console.log("------------------------------------------------");
+
+// 5️⃣ filter() - Remove Even Numbers
+function getOddNumbers(arr) {
+    return arr.filter(num => num % 2 !== 0);
+}
+console.log("Odd Numbers:", getOddNumbers([1,2,3,4,5,6,7,8]));
+
+console.log("------------------------------------------------");
+
+// 6️⃣ Object person - Greeting
+const person = {
+    name: "Sukanya",
+    age: 22,
+    occupation: "Developer"
+};
+
+function greet(p) {
+    return `Hello, my name is ${p.name}. I am ${p.age} years old and I work as a ${p.occupation}.`;
+}
+console.log(greet(person));
+
+console.log("------------------------------------------------");
+
+// 7️⃣ Rectangle Area
+function getArea(rect) {
+    return rect.width * rect.height;
+}
+console.log("Rectangle Area:", getArea({width:5, height:10}));
+
+console.log("------------------------------------------------");
+
+// 8️⃣ Object.keys()
+function getKeys(obj) {
+    return Object.keys(obj);
+}
+console.log("Object Keys:", getKeys({name:"John", age:25, city:"Pune"}));
+
+console.log("------------------------------------------------");
+
+// 9️⃣ Merge Two Objects
+function mergeObjects(obj1, obj2) {
+    return Object.assign({}, obj1, obj2);
+}
+console.log("Merged Object:", mergeObjects({a:1}, {b:2}));
+
+console.log("------------------------------------------------");
+
+// 🔟 reduce() - Sum of Numbers
+function sumNumbers(arr) {
+    return arr.reduce((total, num) => total + num, 0);
+}
+console.log("Sum of Numbers:", sumNumbers([1,2,3,4,5]));
+
+</script>
+
+</body>
+</html>

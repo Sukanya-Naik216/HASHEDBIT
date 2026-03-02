@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Booking Success</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="card" style="max-width:400px;text-align:center;">
+    <h2>Seat Booked Successfully 🎉</h2>
+    <p><b>Booking ID:</b> BK${Math.floor(Math.random()*100000)}</p>
+    <p><b>Name:</b> <span id="n"></span></p>
+    <p><b>Email:</b> <span id="e"></span></p>
+    <p><b>Mobile:</b> <span id="m"></span></p>
+  </div>
+</div>
+
+<script>
+document.getElementById("n").innerText=localStorage.getItem("name");
+document.getElementById("e").innerText=localStorage.getItem("email");
+document.getElementById("m").innerText=localStorage.getItem("mobile");
+</script>
+
+</body>
+</html>

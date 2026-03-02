@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book Seat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="card" style="max-width:400px;">
+    <h2>Book Your Seat</h2>
+    <input type="text" id="name" placeholder="Name">
+    <input type="email" id="email" placeholder="Email">
+    <input type="text" id="mobile" placeholder="Mobile">
+    <button onclick="submitForm()">Submit</button>
+  </div>
+</div>
+
+<script>
+function submitForm(){
+localStorage.setItem("name",name.value);
+localStorage.setItem("email",email.value);
+localStorage.setItem("mobile",mobile.value);
+window.location="success.html";
+}
+</script>
+
+</body>
+</html>
